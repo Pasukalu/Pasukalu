@@ -2,11 +2,7 @@
 
 # Pasukalu · 帕苏卡露
 
-**AI 应用工程 · 本地优先开发工具 · XR · Lean 4**
-
-我喜欢把想法做成能运行的东西，再把别人复现它所需的代码、文档和测试一起留下。
-
-I build AI applications, local-first developer tools, and immersive experiences. I also use Lean 4 to check mathematical proofs.
+我是帕苏卡露。平时写些自己想用的工具，比如 WhaleSwitch。最近在做《百年残响》，想让人走进一百年后的高圆寺站。还有一些图论和 Lean 4 的实验，也放在这里。
 
 [WhaleSwitch](https://github.com/Pasukalu/WhaleSwitch) · [Tokyo Platform XR](https://github.com/Pasukalu/TokyoPlatformXR) · [Lean 4 Research](#lean-4--research) · [所有项目](https://github.com/Pasukalu?tab=repositories)
 
