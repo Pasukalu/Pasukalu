@@ -1,75 +1,18 @@
-<div align="center">
+# 帕苏卡露 / Pasukalu
 
-# Pasukalu · 帕苏卡露
+平时做 AI 应用，也写些自己想用的工具。最近在 Unity 里做一座一百年后的高圆寺站。
 
-我是帕苏卡露。平时写些自己想用的工具，比如 WhaleSwitch。最近在做《百年残响》，想让人走进一百年后的高圆寺站。还有一些图论和 Lean 4 的实验，也放在这里。
+## 最近在做：百年残响
 
-[WhaleSwitch](https://github.com/Pasukalu/WhaleSwitch) · [Tokyo Platform XR](https://github.com/Pasukalu/TokyoPlatformXR) · [Lean 4 Research](#lean-4--research) · [所有项目](https://github.com/Pasukalu?tab=repositories)
+[Tokyo Platform XR](https://github.com/Pasukalu/TokyoPlatformXR) 是从 norio 的开源车站项目做起的同人作品。你可以在 2026 年和 2126 年的站台之间来回走。我最近加了一间潮汐邮局：在那里可以折一只纸船，把回信放进水里。
 
-</div>
+[![《百年残响》潮汐邮局的 VRChat 编辑器截图](https://raw.githubusercontent.com/Pasukalu/TokyoPlatformXR/main/docs/media/v54/vrc-tide-contact.png)](https://github.com/Pasukalu/TokyoPlatformXR)
 
-## 代表项目 · Featured projects
+## 其他做过的东西
 
-<a href="https://github.com/Pasukalu/mochi-reader"><img align="right" src="https://raw.githubusercontent.com/Pasukalu/mochi-reader/main/web/whale.png" width="130" alt="Mochi Reader whale companion"></a>
+- [WhaleSwitch](https://github.com/Pasukalu/WhaleSwitch)：想知道 Codex CLI、Claude Code 和 OpenCode 到底读了哪份配置时，就打开它。也能对比改动、切换配置和回滚。
+- [糯米 · Mochi Reader](https://github.com/Pasukalu/mochi-reader)：边读文档边问，答案可以跳回原文。
+- [VN-Lite](https://github.com/Pasukalu/vn-lite)：在浏览器里写分支剧情的小工具。[试玩](https://pasukalu.github.io/vn-lite/)
+- [图中心与全支配](https://github.com/Pasukalu/center-domination-spectrum) 和 [距离谱的反例](https://github.com/Pasukalu/distance-brouwer-refutation)：把图论里想验证的东西写成 Lean 4 证明和可复现的实验。
 
-- **[WhaleSwitch](https://github.com/Pasukalu/WhaleSwitch)** — A cross-platform desktop app for managing local Codex CLI, Claude Code, and OpenCode configurations. Inspect where settings come from, preview changes, switch profiles, and restore snapshots. [Downloads](https://github.com/Pasukalu/WhaleSwitch/releases)
-- **[Mochi Reader · 糯米](https://github.com/Pasukalu/mochi-reader)** — 鲸鱼娘陪你读技术文档：从原文引用问答，到学习卡、自测和 Markdown 导出。由本地工作台和浏览器侧栏组成。
-- **[Tokyo Platform XR · 百年残响](https://github.com/Pasukalu/TokyoPlatformXR)** — Walk through Tokyo’s Kōenji Station in 2026 and 2126, and follow the story into the Tide Post Office. An unofficial XR adaptation of [norio/tokyo-platform](https://github.com/norio/tokyo-platform) with VRChat PC/PCVR source and a standalone PICO build. [Releases](https://github.com/Pasukalu/TokyoPlatformXR/releases)
-- **[VN-Lite](https://github.com/Pasukalu/vn-lite)** — A small visual-novel engine and editor for branching stories on the web. [Play the demo](https://pasukalu.github.io/vn-lite/)
-
-<br clear="right">
-
-## Lean 4 & Research
-
-| Project | What you can explore |
-| --- | --- |
-| [Center Domination Spectrum](https://github.com/Pasukalu/center-domination-spectrum) | A research preview on graph centers and total domination, with Lean 4 proofs, exact graph enumeration, and an interactive explorer. [Research preview](https://github.com/Pasukalu/center-domination-spectrum/releases/tag/v0.9.1) |
-| [Distance Brouwer Refutation](https://github.com/Pasukalu/distance-brouwer-refutation) | Counterexamples and corrected bounds for two distance-spectral conjectures, with Lean 4-checked arithmetic certificates and an exhaustive small-graph census. |
-
-## More projects
-
-### Developer Tools, Systems & Localization
-
-| Project | Focus |
-| --- | --- |
-| [Viewport Guard](https://github.com/Pasukalu/viewport-guard) | Repeatable checks for responsive-layout regressions, with offline reports. |
-| [VIctory-NVIDIA-CN](https://github.com/Pasukalu/VIctory-NVIDIA-CN) | Simplified Chinese localization & release build of VIctory-NVIDIA (**Rust + D3D12 + Windows GDI**): CJK grayscale overlay renderer for F1 settings menu, F2 bottleneck advisor, F3 stats panel, notices, and UTF-8 CLI/launcher. |
-| [DSH Reliability Lab](https://github.com/Pasukalu/dsh-reliability-lab) | Deterministic fault injection, recovery, and side-effect auditing for DeepSeek Harness agents. |
-| [Claude Design System Prompt](https://github.com/Pasukalu/claude-design-system-prompt) | A system-prompt and procedural-skill library for interface design and accessibility. |
-
-### AI Engineering Systems
-
-| Project | Focus |
-| --- | --- |
-| [RAG QA System](https://github.com/Pasukalu/rag-qa-system) | BM25 + dense retrieval, RRF fusion, cross-encoder reranking, citations, and retrieval evaluation. |
-| [Multi-Agent Research System](https://github.com/Pasukalu/multi-agent-system) | LangGraph planning, execution, review, human approval, checkpoints, and retries. |
-| [LLM Evaluation Suite](https://github.com/Pasukalu/llm-eval-suite) | Evaluation datasets, answer metrics, cost/latency reports, and configurable CI gates. |
-| [MCP Agent System](https://github.com/Pasukalu/mcp-agent-system) | MCP tools and resources, plan–execute–verify orchestration, and offline / live modes. |
-| [Model Serving API](https://github.com/Pasukalu/model-serving-api) | Versioned inference, deterministic A/B routing, lazy loading, and latency/error metrics. |
-
-### Foundations & Creative Tools
-
-| Project | Focus |
-| --- | --- |
-| [nanoGPT + BPE](https://github.com/Pasukalu/nanogpt-bpe) | Byte-level BPE and decoder-only Transformer architecture, with an offline demo mode. |
-| [LoRA Fine-tuning](https://github.com/Pasukalu/lora-finetuning) | LoRA / QLoRA workflows, stub and real modes, and base-versus-tuned comparisons. |
-| [Tabi Kotoba · 旅ことば](https://github.com/Pasukalu/tabi-kotoba) | Immersive Japanese learning for travel and daily life: lessons, simulated dialogues, listening, and spaced repetition. |
-
-## About
-
-I focus on **AI application engineering** and **local-first developer tools**: connecting retrieval, models, agents, evaluation, desktop workflows, and verifiable software.
-
-- **Current role:** HK AI Engineer (WFH)
-- **Based in:** Guangdong, China
-- **Open to:** AI Application Engineer / AI Engineer opportunities, developer tools, and open-source collaboration
-- **Languages:** Python · TypeScript · Rust · JavaScript · Go · Lean 4
-- **Tools across my projects:** FastAPI · Tauri 2 · Pydantic · SQLite · LangGraph · PyTorch · Docker · GitHub Actions
-
-My background also includes fan-game production, science communication, music production, and community operations. Those experiences shape how I explain technical ideas and design for real users.
-
-## Let’s connect
-
-I’m looking for **AI application engineering opportunities** and collaborators building useful LLM applications, developer tools, and creative technology.
-
-- **Email:** [mrpascalpa@icloud.com](mailto:mrpascalpa@icloud.com)
-- **Projects:** [github.com/Pasukalu](https://github.com/Pasukalu?tab=repositories)
+[所有仓库](https://github.com/Pasukalu?tab=repositories) · [邮箱](mailto:mrpascalpa@icloud.com)
