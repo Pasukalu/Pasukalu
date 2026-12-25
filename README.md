@@ -1,10 +1,18 @@
-# 帕苏卡露 · Pasukalu
+<h1 align="center">帕苏卡露 · Pasukalu</h1>
 
-我做可以走进去的故事。最近在 North Window Studio 做 PICO 混合现实游戏，也做 VRChat 世界，偶尔研究智能体可靠性和 Lean 4。
+<p align="center">
+  <b>我做可以走进去的故事。</b><br>
+  XR storytelling · PICO / VRChat · Open-source development
+</p>
 
-[X / @Pasukalu0](https://x.com/Pasukalu0) · [邮件联系](mailto:mrpascalpa@icloud.com)
+<p align="center">
+  <a href="https://x.com/Pasukalu0">X / @Pasukalu0</a> ·
+  <a href="mailto:mrpascalpa@icloud.com">邮件联系</a>
+</p>
 
-## 两个圣诞夜
+在 North Window Studio 做 PICO 混合现实游戏，也用 Unity 和 UdonSharp 创作 VRChat 世界。除了游戏开发，我还关注智能体可靠性、图形工具和 Lean 4。
+
+## 精选作品 · Featured projects
 
 <table>
 <tr>
@@ -12,33 +20,47 @@
 <a href="https://pasukalu.github.io/christmas-magic-workshop/"><img src="https://raw.githubusercontent.com/Pasukalu/ChristmasMagicWorkshop-PICO/main/docs/scene0.webp" alt="圣诞魔法工坊：圣诞树与小鹿" width="100%"></a>
 <h3><a href="https://pasukalu.github.io/christmas-magic-workshop/">圣诞魔法工坊</a></h3>
 把雪村放在桌上，伸手喂小鹿，为自己的雪村铺一圈铁轨，再坐进驾驶室发车。<br><br>
-PICO · MR · Kotlin · 3.1.1<br>
+<sub>PICO · Mixed Reality · Kotlin</sub><br>
 <a href="https://pasukalu.github.io/christmas-magic-workshop/">官网与五首原声</a> · <a href="https://github.com/Pasukalu/ChristmasMagicWorkshop-PICO">游戏源码</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://pasukalu.github.io/christmas-last-train/"><img src="https://raw.githubusercontent.com/Pasukalu/christmas-last-train/main/assets/art/share.jpg" alt="圣诞末班车：狐狸车长杜松与极光列车" width="100%"></a>
 <h3><a href="https://pasukalu.github.io/christmas-last-train/">圣诞末班车</a></h3>
 平安夜，房间里多了一扇落雪的窗。跟着狐狸车长杜松，去找小满留给爸爸的灯。<br><br>
-PICO · MR 叙事解谜 · 4.2.0 · 已上架 Vibe Lab<br>
+<sub>PICO · MR 叙事解谜 · 已上架 Vibe Lab</sub><br>
 <a href="https://pasukalu.github.io/christmas-last-train/">官网与十首原声</a> · <a href="https://github.com/Pasukalu/ChristmasLastTrain-PICO">游戏源码</a>
 </td>
 </tr>
 </table>
 
-## VRChat 世界
+### VRChat 世界 · Worlds
 
-**[星鯨楽堂（Hoshikujira）](https://github.com/Pasukalu/TokyoPlatformXR)** · Unity / UdonSharp · 开发中  
-已完成本地构建，正在准备客户端与多人体验验证。
+- **[星鯨楽堂（Hoshikujira）](https://github.com/Pasukalu/TokyoPlatformXR)**：Unity / UdonSharp，开发中。已完成本地构建，正在准备客户端与多人体验验证。
+- **[百年残响](https://github.com/Pasukalu/TokyoPlatformXR#已归档项目不再更新tokyo-platform-xr)**：历史项目，已停止开发。从 norio 的开源车站项目出发，把高圆寺站放进 2026 年和 2126 年，再用一间潮汐邮局连接两个时代。
 
-**百年残响** · 已停止开发，留档  
-从 norio 的开源车站项目出发，把高圆寺站放进 2026 年和 2126 年。相隔百年的站台中间，有一间可以把回信折成纸船的潮汐邮局。[历史项目](https://github.com/Pasukalu/TokyoPlatformXR#已归档项目不再更新tokyo-platform-xr)
+## 开源贡献 · Open-source contributions
 
-## 写代码时想弄清的事
+**已合并 · Merged**
 
-- **[智能体可靠性实验](https://github.com/Pasukalu/dsh-reliability-lab)**：故意让智能体中断，检查它能不能恢复、有没有重复执行操作；支持故障注入和可复现的离线测试。
-- **[图中心与全支配](https://github.com/Pasukalu/center-domination-spectrum)**：枚举小图、寻找反例，用 Lean 4 检查证明。
+| 项目 | 贡献 |
+| --- | --- |
+| [Floe #1144](https://github.com/jannskiee/floe/pull/1144) | 修复切换服务器地址后显示旧连接测试结果的问题。 |
+| [e2e #3287](https://github.com/e2e-inc/e2e/pull/3287) | 更新简体中文文档中的 PR 测试产物与报告说明。 |
 
-## 上游贡献
+**已提交，待审核 · Open pull requests**
 
-- [Floe #1144](https://github.com/jannskiee/floe/pull/1144)：修复切换服务器地址后显示旧连接测试结果的问题（已合并）。
-- [e2e #3287](https://github.com/e2e-inc/e2e/pull/3287)：更新简体中文文档中的 PR 测试产物与报告说明（已合并）。
+| 项目 | 贡献 |
+| --- | --- |
+| [Khronos OpenXR SDK #626](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/626) | 修复禁用异常处理时的 Loader 编译问题。 |
+| [Khronos glTF Validator #261](https://github.com/KhronosGroup/glTF-Validator/pull/261) | 修复 CLI 无法处理资源时错误返回成功状态的问题。 |
+| [Khronos KTX-Software #1342](https://github.com/KhronosGroup/KTX-Software/pull/1342) | 为超大纹理增加可移植性提示，不改变输出内容。 |
+| [vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) | 为 VRChat 项目的锁定依赖增加候选仓库查询。 |
+
+## 技术实验 · Engineering & research
+
+- **[DSH Reliability Lab](https://github.com/Pasukalu/dsh-reliability-lab)**：故意让智能体中断，检查它能不能恢复、有没有重复执行操作；支持故障注入和可复现的离线测试。
+- **[Center Domination Spectrum](https://github.com/Pasukalu/center-domination-spectrum)**：枚举小图、寻找反例，用 Lean 4 检查证明。
+
+---
+
+<p align="center"><sub>PICO · Unity · UdonSharp · Kotlin · Rust · Python · Lean 4</sub></p>
