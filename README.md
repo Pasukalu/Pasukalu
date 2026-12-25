@@ -44,6 +44,7 @@
 
 | 项目 | 贡献 |
 | --- | --- |
+| [Pinch #1](https://github.com/Chinglem/Pinch/pull/1) | 防止源码重建覆盖宿主配置，新增重建保留与显式重置回归测试。 |
 | [Floe #1144](https://github.com/jannskiee/floe/pull/1144) | 修复切换服务器地址后显示旧连接测试结果的问题。 |
 | [e2e #3287](https://github.com/e2e-inc/e2e/pull/3287) | 更新简体中文文档中的 PR 测试产物与报告说明。 |
 
@@ -55,6 +56,9 @@
 | [Khronos glTF Validator #261](https://github.com/KhronosGroup/glTF-Validator/pull/261) | 修复 CLI 无法处理资源时错误返回成功状态的问题。 |
 | [Khronos KTX-Software #1342](https://github.com/KhronosGroup/KTX-Software/pull/1342) | 为超大纹理增加可移植性提示，不改变输出内容。 |
 | [vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) | 为 VRChat 项目的锁定依赖增加候选仓库查询。 |
+| [Khronos glTF-Blender-IO #2833](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2833) | 静态网格导入时避免创建不必要的临时对象。 |
+| [UniVRM #2855](https://github.com/vrm-c/UniVRM/pull/2855) | 防止弹簧骨骼缓冲区释放后重新分配备份数组，并保持后续缓冲区偏移正确。 |
+| [ONNX #9178](https://github.com/onnx/onnx/pull/9178) | 补充 ReduceSum 在旧、新算子版本及空／省略轴输入下的形状推断回归测试。 |
 
 ## 技术实验 · Engineering & research
 
