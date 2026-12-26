@@ -10,7 +10,7 @@
   <a href="mailto:mrpascalpa@icloud.com">邮件联系</a>
 </p>
 
-在 North Window Studio 做 PICO 混合现实游戏，也用 Unity 和 UdonSharp 创作 VRChat 世界。除了游戏开发，我还关注智能体可靠性、图形工具和 Lean 4。
+在 North Window Studio 做 PICO 混合现实游戏，也用 Unity 和 UdonSharp 创作 VRChat 世界。除了游戏开发，我也在做 VRChat 创作者工具，参与图形、跨平台开发和 AI 基础设施的开源贡献。
 
 ## 精选作品 · Featured projects
 
@@ -38,27 +38,31 @@
 - **[星鯨楽堂（Hoshikujira）](https://github.com/Pasukalu/TokyoPlatformXR)**：Unity / UdonSharp，开发中。已完成本地构建，正在准备客户端与多人体验验证。
 - **[百年残响](https://github.com/Pasukalu/TokyoPlatformXR#已归档项目不再更新tokyo-platform-xr)**：历史项目，已停止开发。从 norio 的开源车站项目出发，把高圆寺站放进 2026 年和 2126 年，再用一间潮汐邮局连接两个时代。
 
+## 创作者工具 · Creator tools
+
+**[WorldCheck for VRChat](https://github.com/Pasukalu/worldcheck-for-vrchat)** · Unity Editor / C# · MIT · 0.1.0
+
+一个面向世界作者的本地发布前检查器：扫描场景结构、资源引用、材质、出生点和性能预算，支持问题定位、HTML / JSON 报告及 CI 批处理。独立核心测试已通过，Unity SDK 集成仍待实际验收。
+
 ## 开源贡献 · Open-source contributions
 
 **已合并 · Merged**
 
 | 项目 | 贡献 |
 | --- | --- |
-| [Pinch #1](https://github.com/Chinglem/Pinch/pull/1) | 防止源码重建覆盖宿主配置，新增重建保留与显式重置回归测试。 |
+| [Pinch #1](https://github.com/Chinglem/Pinch/pull/1) | 防止源码重建覆盖宿主配置，新增回归测试。 |
 | [Floe #1144](https://github.com/jannskiee/floe/pull/1144) | 修复切换服务器地址后显示旧连接测试结果的问题。 |
 | [e2e #3287](https://github.com/e2e-inc/e2e/pull/3287) | 更新简体中文文档中的 PR 测试产物与报告说明。 |
 
-**已提交，待审核 · Open pull requests**
+**已提交，待审核 · Selected open pull requests**
 
-| 项目 | 贡献 |
+| 领域 | 项目与改动 |
 | --- | --- |
-| [Khronos OpenXR SDK #626](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/626) | 修复禁用异常处理时的 Loader 编译问题。 |
-| [Khronos glTF Validator #261](https://github.com/KhronosGroup/glTF-Validator/pull/261) | 修复 CLI 无法处理资源时错误返回成功状态的问题。 |
-| [Khronos KTX-Software #1342](https://github.com/KhronosGroup/KTX-Software/pull/1342) | 为超大纹理增加可移植性提示，不改变输出内容。 |
-| [vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) | 为 VRChat 项目的锁定依赖增加候选仓库查询。 |
-| [Khronos glTF-Blender-IO #2833](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2833) | 静态网格导入时避免创建不必要的临时对象。 |
-| [UniVRM #2855](https://github.com/vrm-c/UniVRM/pull/2855) | 防止弹簧骨骼缓冲区释放后重新分配备份数组，并保持后续缓冲区偏移正确。 |
-| [ONNX #9178](https://github.com/onnx/onnx/pull/9178) | 补充 ReduceSum 在旧、新算子版本及空／省略轴输入下的形状推断回归测试。 |
+| XR / Unity | [OpenXR #626](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/626) Loader 无异常编译；[Modular Avatar #2287](https://github.com/bdunderscore/modular-avatar/pull/2287) 动画状态机名称修复（Unity 回归验收）；[UniVRM #2855](https://github.com/vrm-c/UniVRM/pull/2855) 弹簧骨骼缓冲区修复；[vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) 锁定包候选仓库查询。 |
+| 图形与资产 | [glTF-Blender-IO #2833](https://github.com/KhronosGroup/glTF-Blender-IO/pull/2833) 静态网格导入优化；[glTF Validator #261](https://github.com/KhronosGroup/glTF-Validator/pull/261) CLI 退出码；[KTX #1342](https://github.com/KhronosGroup/KTX-Software/pull/1342) 超大纹理提示；[Assimp #7230](https://github.com/assimp/assimp/pull/7230) 3DS 拓扑法线平滑选项；[trimesh #2809](https://github.com/mikedh/trimesh/pull/2809) glTF 图元加载。 |
+| AI / 开发工具 | [ONNX #9178](https://github.com/onnx/onnx/pull/9178) 形状推断回归测试；[spaCy #14118](https://github.com/explosion/spaCy/pull/14118) Doc.tensor hook；[Jupyter Client #1184](https://github.com/jupyter/jupyter_client/pull/1184) ZeroMQ I/O 线程配置；[Winit #4947](https://github.com/rust-windowing/winit/pull/4947) Wayland 客户端装饰按钮配置。 |
+
+<sub>已合并和待审核的贡献分开列出；测试范围与限制见各 PR。</sub>
 
 ## 技术实验 · Engineering & research
 
