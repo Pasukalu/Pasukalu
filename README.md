@@ -56,12 +56,12 @@
 | [Floe #1144](https://github.com/jannskiee/floe/pull/1144) | 修复切换服务器地址后显示旧连接测试结果的问题。 |
 | [e2e #3287](https://github.com/e2e-inc/e2e/pull/3287) | 更新简体中文文档中的 PR 测试产物与报告说明。 |
 
-**已提交，待审核 · 14 open upstream pull requests**
+**已提交，待审核 · 17 open upstream pull requests**
 
 | 领域 | 项目与改动 |
 | --- | --- |
-| XR / Unity | [OpenXR #626](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/626) Loader 无异常编译；[UniVRM #2855](https://github.com/vrm-c/UniVRM/pull/2855) 弹簧骨骼缓冲区修复；[vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) 锁定包候选仓库查询；[lilToon #448](https://github.com/lilxyzw/lilToon/pull/448) Avatar 预处理动画片段去重。 |
-| 图形与资产 | [SPIRV-Tools #7113](https://github.com/KhronosGroup/SPIRV-Tools/pull/7113) 保留跨阶段 shader payload 成员；[SPIRV-Cross #2814](https://github.com/KhronosGroup/SPIRV-Cross/pull/2814) 指令结果名称关键字冲突；[glTF Validator #261](https://github.com/KhronosGroup/glTF-Validator/pull/261) CLI 退出码；[KTX #1342](https://github.com/KhronosGroup/KTX-Software/pull/1342) 超大纹理提示；[Assimp #7230](https://github.com/assimp/assimp/pull/7230) 3DS 拓扑法线平滑选项；[trimesh #2809](https://github.com/mikedh/trimesh/pull/2809) glTF 图元加载。 |
+| XR / Unity | [OpenXR #626](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/626) Loader 无异常编译；[UniVRM #2855](https://github.com/vrm-c/UniVRM/pull/2855) 弹簧骨骼缓冲区修复；[vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) 锁定包候选仓库查询；[lilToon #448](https://github.com/lilxyzw/lilToon/pull/448) Avatar 预处理动画片段去重；[AvatarOptimizer #1846](https://github.com/anatawa12/AvatarOptimizer/pull/1846) Material Contacts 网格合并优化。 |
+| 图形与资产 | [SPIRV-Tools #7113](https://github.com/KhronosGroup/SPIRV-Tools/pull/7113) 保留跨阶段 shader payload 成员；[SPIRV-Cross #2814](https://github.com/KhronosGroup/SPIRV-Cross/pull/2814) 指令结果名称关键字冲突；[DXC #9243](https://github.com/microsoft/DirectXShaderCompiler/pull/9243) FP16 fwidth SPIR-V 修复；[glTF Validator #261](https://github.com/KhronosGroup/glTF-Validator/pull/261) CLI 退出码；[KTX #1342](https://github.com/KhronosGroup/KTX-Software/pull/1342) 超大纹理提示；[KTX #1346](https://github.com/KhronosGroup/KTX-Software/pull/1346) 调试宏泄漏导致的 Windows 链接修复；[Assimp #7230](https://github.com/assimp/assimp/pull/7230) 3DS 拓扑法线平滑选项；[trimesh #2809](https://github.com/mikedh/trimesh/pull/2809) glTF 图元加载。 |
 | AI / 开发工具 | [ONNX Runtime #34955](https://github.com/microsoft/onnxruntime/pull/34955) CPU 有符号整数除法溢出修复；[spaCy #14118](https://github.com/explosion/spaCy/pull/14118) Doc.tensor hook；[Jupyter Client #1184](https://github.com/jupyter/jupyter_client/pull/1184) ZeroMQ I/O 线程配置；[Winit #4947](https://github.com/rust-windowing/winit/pull/4947) Wayland 客户端装饰按钮配置。 |
 
 <sub>状态更新于 2026-12-28。已合并和待审核的贡献分开列出；测试范围与限制见各 PR。</sub>
