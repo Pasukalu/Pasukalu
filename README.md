@@ -46,25 +46,26 @@
 
 ## 开源贡献 · Open-source contributions
 
-**已合并 · 5 merged upstream contributions**
+**精选已合并贡献 · 6 selected merged PRs**
 
 | 项目 | 贡献 |
 | --- | --- |
+| [KTX-Software-CTS #92](https://github.com/KhronosGroup/KTX-Software-CTS/pull/92) | 为 `ktx create` 增加 9 个超大纹理回归用例，验证 16,384 像素边界、警告开关及输出文件一致性。 |
 | [Modular Avatar #2287](https://github.com/bdunderscore/modular-avatar/pull/2287) | 修复 Reactive Components 生成的 Unity 动画状态机名称警告，保留动画绑定；真实 Unity 回归测试及负对照通过。 |
 | [ONNX #9178](https://github.com/onnx/onnx/pull/9178) | 补齐 ReduceSum 在 Opset 11 / 13 中对负轴、空轴与动态维度的形状推断回归测试。 |
 | [Pinch #1](https://github.com/Chinglem/Pinch/pull/1) | 防止源码重建覆盖宿主配置，新增回归测试。 |
 | [Floe #1144](https://github.com/jannskiee/floe/pull/1144) | 修复切换服务器地址后显示旧连接测试结果的问题。 |
 | [e2e #3287](https://github.com/e2e-inc/e2e/pull/3287) | 更新简体中文文档中的 PR 测试产物与报告说明。 |
 
-**已提交，待审核 · 17 open upstream pull requests**
+**已提交，尚未合并 · 18 open upstream pull requests**
 
 | 领域 | 项目与改动 |
 | --- | --- |
-| XR / Unity | [OpenXR #626](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/626) Loader 无异常编译；[UniVRM #2855](https://github.com/vrm-c/UniVRM/pull/2855) 弹簧骨骼缓冲区修复；[vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) 锁定包候选仓库查询；[lilToon #448](https://github.com/lilxyzw/lilToon/pull/448) Avatar 预处理动画片段去重；[AvatarOptimizer #1846](https://github.com/anatawa12/AvatarOptimizer/pull/1846) Material Contacts 网格合并优化。 |
+| XR / Unity | [OpenXR #626](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/626) Loader 无异常编译；[OpenXR #628](https://github.com/KhronosGroup/OpenXR-SDK-Source/pull/628) 为 Azure 的 Windows 构建矩阵和源码归档构建固定 VS 2022 镜像；[UniVRM #2855](https://github.com/vrm-c/UniVRM/pull/2855) 弹簧骨骼缓冲区修复；[vrc-get #3515](https://github.com/vrc-get/vrc-get/pull/3515) 锁定包候选仓库查询；[lilToon #448](https://github.com/lilxyzw/lilToon/pull/448) Avatar 预处理动画片段去重；[AvatarOptimizer #1846](https://github.com/anatawa12/AvatarOptimizer/pull/1846) Material Contacts 网格合并优化。 |
 | 图形与资产 | [SPIRV-Tools #7113](https://github.com/KhronosGroup/SPIRV-Tools/pull/7113) 保留跨阶段 shader payload 成员；[SPIRV-Cross #2814](https://github.com/KhronosGroup/SPIRV-Cross/pull/2814) 指令结果名称关键字冲突；[DXC #9243](https://github.com/microsoft/DirectXShaderCompiler/pull/9243) FP16 fwidth SPIR-V 修复；[glTF Validator #261](https://github.com/KhronosGroup/glTF-Validator/pull/261) CLI 退出码；[KTX #1342](https://github.com/KhronosGroup/KTX-Software/pull/1342) 超大纹理提示；[KTX #1346](https://github.com/KhronosGroup/KTX-Software/pull/1346) 调试宏泄漏导致的 Windows 链接修复；[Assimp #7230](https://github.com/assimp/assimp/pull/7230) 3DS 拓扑法线平滑选项；[trimesh #2809](https://github.com/mikedh/trimesh/pull/2809) glTF 图元加载。 |
 | AI / 开发工具 | [ONNX Runtime #34955](https://github.com/microsoft/onnxruntime/pull/34955) CPU 有符号整数除法溢出修复；[spaCy #14118](https://github.com/explosion/spaCy/pull/14118) Doc.tensor hook；[Jupyter Client #1184](https://github.com/jupyter/jupyter_client/pull/1184) ZeroMQ I/O 线程配置；[Winit #4947](https://github.com/rust-windowing/winit/pull/4947) Wayland 客户端装饰按钮配置。 |
 
-<sub>状态更新于 2026-12-28。已合并和待审核的贡献分开列出；测试范围与限制见各 PR。</sub>
+<sub>状态更新于 2027-01-01。已通过评审但尚未合并的 PR 仍列在开放列表中；测试范围与限制见各 PR。</sub>
 
 ## 技术实验 · Engineering & research
 
